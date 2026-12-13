@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 <div align="center">
 
 # David Santander
@@ -42,5 +39,3 @@ Desarrollo de aplicaciones web, APIs REST y sistemas móviles *Offline-First* or
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DavidSantander0&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidSantander0&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 </div>
-
--->
