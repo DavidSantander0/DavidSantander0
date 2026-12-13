@@ -4,8 +4,8 @@
 ### Desarrollador de Software Full-Stack & Mobile
 
 [![GitHub](https://img.shields.io/badge/GitHub-DavidSantander0-181717?style=for-the-badge&logo=github)](https://github.com/DavidSantander0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-[![Email](https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-santander-487931437/)
+[![Email](https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidsuper7575@gmail.com)
 
 Desarrollo de aplicaciones web, APIs REST y sistemas móviles *Offline-First* orientados a resolver problemas operativos reales.
 
