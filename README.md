@@ -24,7 +24,7 @@ Desarrollo de aplicaciones web, APIs REST y sistemas móviles *Offline-First* or
 
 ---
 
-## 🚀 Proyectos Destacados
+##  Proyectos Destacados
 
 | Proyecto | Descripción | Stack Principal |
 | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ Desarrollo de aplicaciones web, APIs REST y sistemas móviles *Offline-First* or
 
 ---
 
-## 📊 Actividad en GitHub
+##  Actividad en GitHub
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DavidSantander0&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub" />
