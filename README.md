@@ -7,7 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-santander-487931437/)
 [![Email](https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidsuper7575@gmail.com)
 
-Desarrollo de aplicaciones web, APIs REST y sistemas móviles *Offline-First* orientados a resolver problemas operativos reales.
+
+Desarrollo de aplicaciones web, APIs REST y sistemas móviles orientados a resolver problemas operativos reales.
 
 </div>
 
